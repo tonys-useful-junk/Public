@@ -1,0 +1,16 @@
+.tuj-collection .department-banner a{color:inherit}
+.tuj-collection h1{font:900 clamp(2.4rem,6vw,4.6rem)/1 Arial,sans-serif;letter-spacing:-.05em;margin:1.5rem 0 .6rem}
+.tuj-collection>p{font:italic 1.25rem/1.45 Georgia,serif}
+.tuj-wisdom{background:#f7f5ee;color:#252223;border-block:4px solid currentColor;padding:clamp(1rem,4vw,3rem);text-align:center;margin:2rem 0}
+.tuj-wisdom [hidden]{display:none!important}
+.tuj-wisdom h2,.tuj-collection>h2{font:800 .9rem/1.4 Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;margin:0}
+.tuj-wisdom blockquote{font:italic clamp(1.55rem,3.5vw,2.7rem)/1.2 Georgia,serif;letter-spacing:-.02em;max-width:32ch;margin:1.2rem auto;padding:0;border:0}
+.tuj-wisdom button{background:#252223;color:white;font:bold 1rem/1.35 Arial,sans-serif;min-height:46px;border:0;padding:.7rem 1.2rem;cursor:pointer}
+.tuj-wisdom button:hover{text-decoration:underline}
+.tuj-wisdom button:focus-visible{outline:3px solid #007395;outline-offset:4px}
+.tuj-collection ol{padding:0;list-style:decimal-leading-zero inside}
+.tuj-collection li{border-top:1px solid #bbb;padding:1rem 0;font:1.2rem/1.5 Georgia,serif}
+.tuj-collection li::marker{font:bold .85rem Arial,sans-serif;color:#615953}
+.tuj-collection img{display:block;max-width:100%;height:auto;margin:1rem auto}
+.tuj-collection aside{border-top:2px solid;padding:.2rem 0;font:italic 1rem/1.5 Georgia,serif}
+@media print{.tuj-wisdom{display:none}}

@@ -1,0 +1,20 @@
+.garage{--trail:#007b98}
+.garage h1,.garage-lead h2{font:900 clamp(2rem,5vw,4.4rem)/1 Arial,sans-serif;letter-spacing:-.045em;margin:1.2rem 0 .7rem}
+.garage small,.garage summary{font:bold .9rem Arial,sans-serif;text-transform:uppercase;letter-spacing:.055em}
+.garage a{color:#00667f;text-underline-offset:.17em}
+.garage-lead{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:2rem;border-block:3px solid var(--trail);padding:1.3rem 0;margin:2rem 0}
+.garage-lead h2{font-size:clamp(2rem,4vw,3.3rem)}
+.garage-lead h2 a{color:inherit;text-decoration:none}
+.garage-lead img{width:100%;display:block}
+.garage-story{max-width:68ch;margin:2rem auto;font:clamp(1.1rem,1.6vw,1.3rem)/1.62 Georgia,serif;overflow-wrap:anywhere}
+.garage-story :is(details,aside,figcaption){font:1rem/1.5 Arial,sans-serif;background:#f0f3f3;padding:.8rem 1rem;margin:0}
+.garage-story details{border-left:4px solid var(--trail);margin:1rem 0}
+.garage-story summary{cursor:pointer}
+.garage-story h2{border-top:4px solid var(--trail);padding-top:.7rem;margin:2.5rem 0 1rem;font:900 1.8em/1.07 Arial,sans-serif;letter-spacing:-.035em}
+.garage-story h3{font:bold 1.25em/1.15 Arial,sans-serif;margin:2rem 0 .7rem}
+.garage-story figure{margin:1.8rem auto;width:fit-content;max-width:100%}
+.garage-story img{display:block;max-width:100%;height:auto;margin:auto}
+.garage-story table{font:1rem/1.4 Arial,sans-serif;border-collapse:collapse}
+.garage-story :is(td,th){border-bottom:1px solid #aaa;vertical-align:top;text-align:left;padding:.5rem}
+.garage-story a[href*="norcalbroncos"]{font: .78rem Arial,sans-serif;white-space:nowrap}
+@media(max-width:720px){.garage-lead{grid-template-columns:1fr;gap:1rem}}

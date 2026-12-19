@@ -1,0 +1,374 @@
+:root {
+  --cyan: #00aeef;
+  --magenta: #ec008c;
+  --yellow: #fff200;
+  --ink: #231f20;
+  --paper: #ffffff;
+  --gray: #efeeee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 4%;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+.registration-bar {
+  height: 9px;
+  background:
+    linear-gradient(
+      var(--cyan) 40%,
+      transparent 40% 60%
+    ),
+    linear-gradient(
+      90deg,
+      var(--magenta) 91%,
+      white 91% 92%,
+      var(--yellow) 92%
+    );
+}
+
+.masthead {
+  text-align: center;
+  padding: 12px 0;
+}
+
+.masthead a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: clamp(25px, 7.5vw, 84px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+.masthead p {
+  margin: 4px 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.edition {
+  border-top: 2px solid var(--ink);
+  padding: 10px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 14px;
+  background: var(--gray);
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+main {
+  min-height: 350px;
+}
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Department identities */
+
+.dept-magenta {
+  --department-color: #d90078;
+}
+
+.dept-green {
+  --department-color: #397c34;
+}
+
+.dept-cyan {
+  --department-color: #007da9;
+}
+
+.dept-yellow {
+  --department-color: #ffed00;
+}
+
+/* Primary navigation */
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 28px;
+  padding: 12px 0;
+  margin-bottom: 24px;
+  border-top: 1px solid #ccc;
+  border-bottom: 2px solid var(--ink);
+}
+
+.navigation a {
+  color: var(--ink);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  padding: 5px 2px;
+  border-bottom: 4px solid transparent;
+}
+
+.navigation a:hover,
+.navigation a.active {
+  border-bottom-color:
+    var(--department-color, var(--ink));
+}
+
+/* Department landing pages */
+
+.department-banner {
+  padding: 8px 14px;
+  background: var(--department-color);
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.dept-yellow .department-banner {
+  color: var(--ink);
+}
+
+.department h1 {
+  font-size: clamp(36px, 6vw, 64px);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  margin: 24px 0 12px;
+}
+
+.department > p {
+  font-size: 18px;
+  max-width: 750px;
+}
+
+.empty-section {
+  margin: 48px 0;
+  padding: 24px;
+  border: 1px dashed #aaa;
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 600px) {
+  .navigation {
+    gap: 6px 16px;
+  }
+
+  .navigation a {
+    font-size: 11px;
+  }
+}
+/* ========================================
+   FRONT PAGE
+   ======================================== */
+
+.feature-card,
+.department-card {
+  border: 1px solid #aaa;
+  background: var(--paper);
+}
+
+.feature-card {
+  margin: 20px 0;
+}
+
+.feature-body {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.feature-body.has-image {
+  grid-template-columns: 1.15fr 1fr;
+}
+
+.feature-copy {
+  padding: 24px;
+}
+
+.feature-copy h1 {
+  margin: 0 0 12px;
+  font-size: clamp(32px, 4.5vw, 52px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+.feature-copy p {
+  font-size: 17px;
+  line-height: 1.55;
+  max-width: 72ch;
+}
+
+.feature-subtitle {
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #555;
+}
+
+/* Featured photography */
+
+.feature-image {
+  position: relative;
+  margin: 0;
+  align-self: center;
+}
+
+.feature-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.feature-image figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 6px 12px;
+  background: rgba(0, 0, 0, 0.75);
+  color: white;
+  font-size: 12px;
+}
+
+/* Department grid */
+
+.department-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.department-card {
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.15s ease;
+}
+
+.department-card:hover {
+  border-color: var(--ink);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px;
+}
+
+.card-body h2 {
+  margin: 0 0 10px;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+
+.card-body h2 a {
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.card-body h2 a:hover {
+  text-decoration: underline;
+}
+
+.card-body p {
+  margin: 0 0 18px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.card-bottom {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+/* Editorial conventions */
+
+.read-more {
+  display: inline-block;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.read-more:hover {
+  text-decoration-thickness: 3px;
+}
+
+.editorial-note {
+  margin-top: 24px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+
+.recent-articles {
+  margin: 0 0 16px;
+  padding-left: 20px;
+}
+
+.recent-articles li {
+  margin-bottom: 6px;
+}
+
+.recent-articles a {
+  color: var(--ink);
+  font-size: 15px;
+}
+
+/* Mobile edition */
+
+@media (max-width: 720px) {
+
+  .department-grid,
+  .feature-body.has-image {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-copy {
+    padding: 18px;
+  }
+
+  .card-body h2 {
+    font-size: 24px;
+  }
+
+}
